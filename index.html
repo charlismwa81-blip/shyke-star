@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shyke Star — independent software and mobile app developer. Discover StarTube Music and other projects.">
+  <meta name="theme-color" content="#10231d">
+  <title>Shyke Star | Software & Mobile Apps</title>
+  <style>
+    :root { color-scheme: light; --ink:#17231f; --muted:#60716a; --green:#18794e; --mint:#e8f4ed; --line:#dce7e0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:#f7faf8; line-height:1.6; }
+    header { background:#10231d; color:#fff; padding:22px max(6vw,24px); }
+    .nav { max-width:1080px; margin:auto; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.2px; font-size:1.15rem; }
+    .tag { color:#c7dfd1; font-size:.92rem; }
+    main { max-width:1080px; margin:auto; padding:64px 24px 80px; }
+    .hero { padding:54px; border-radius:26px; background:linear-gradient(135deg,#e8f4ed,#f2f8f4); border:1px solid var(--line); }
+    .eyebrow { color:var(--green); text-transform:uppercase; letter-spacing:2px; font-weight:800; font-size:.78rem; }
+    h1 { font-size:clamp(2.3rem,6vw,4.3rem); line-height:1.08; margin:14px 0 18px; letter-spacing:-1.8px; }
+    .intro { max-width:680px; color:#45574e; font-size:1.12rem; }
+    .section { margin-top:54px; }
+    h2 { font-size:1.65rem; margin:0 0 14px; }
+    .card { max-width:700px; padding:26px; border:1px solid var(--line); border-radius:20px; background:#fff; }
+    .card p { color:var(--muted); margin:8px 0 18px; }
+    .button { display:inline-block; padding:11px 17px; border-radius:999px; background:var(--green); color:#fff; text-decoration:none; font-weight:700; }
+    .button:hover { background:#11633f; }
+    footer { border-top:1px solid var(--line); padding:24px; text-align:center; color:var(--muted); font-size:.9rem; }
+    @media(max-width:600px) { .hero{padding:32px 24px;} main{padding-top:34px;} .nav{align-items:flex-start;flex-direction:column;} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">Shyke Star</div>
+      <div class="tag">Independent Software &amp; App Development</div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Welcome</div>
+      <h1>Thoughtful software.<br>Useful experiences.</h1>
+      <p class="intro">Shyke Star is an independent software and mobile app development identity focused on building practical digital products and user-friendly experiences.</p>
+    </section>
+
+    <section class="section" id="apps">
+      <h2>Apps &amp; Projects</h2>
+      <article class="card">
+        <div class="eyebrow">Android app</div>
+        <h3>StarTube Music</h3>
+        <p>A music and video experience for discovering and enjoying media on Android.</p>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.shykestar.startubemusic" target="_blank" rel="noopener">View on Google Play</a>
+      </article>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About</h2>
+      <p>Shyke Star develops and maintains software projects, with a focus on mobile applications, media experiences, and useful everyday tools.</p>
+      <p>For app-specific support and developer contact details, please use the contact information provided on the relevant Google Play listing.</p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Shyke Star. All rights reserved.</footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
